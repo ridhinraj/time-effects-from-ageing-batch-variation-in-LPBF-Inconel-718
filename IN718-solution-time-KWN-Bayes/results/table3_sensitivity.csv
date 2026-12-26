@@ -1,0 +1,10 @@
+variant,gain_M0,gain_M1,gain_M2,best
+reference 400 live points,1.93,1.33,3.14,M2
+validity bound 0.7 nm,1.75,1.44,2.88,M2
+validity bound 1.5 nm,0.57,1.66,2.64,M2
+Q 110-280 kJ/mol,2.49,1.50,3.14,M2
+surrogate variance 64 HV2,2.14,2.01,2.03,tie
+without L7,2.74,2.55,3.82,M2
+without L15,3.40,1.07,2.77,M0
+without L7 and L15,2.95,3.96,5.36,M2
+without L13,1.31,2.18,1.42,M1

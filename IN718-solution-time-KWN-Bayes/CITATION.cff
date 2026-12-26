@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the associated article and this archive."
+title: "Data and code for: Can hardness distinguish solution-time effects from ageing-batch variation in laser powder bed fused Inconel 718? A Bayesian precipitation-model study"
+authors:
+  - name: "Jaison K A"
+    affiliation: "Department of Materials Science and Engineering, National Institute of Technology Calicut"
+  - name: "Ridhin Raj V R"
+    affiliation: "Department of Materials Science and Engineering, National Institute of Technology Calicut"
+  - name: "T Suresh Kumar"
+    affiliation: "Department of Materials Science and Engineering, National Institute of Technology Calicut"
+# doi: add the Zenodo DOI after the first release

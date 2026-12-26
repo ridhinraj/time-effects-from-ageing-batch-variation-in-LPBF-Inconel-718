@@ -1,0 +1,4 @@
+quantity,value,note
+mean radius (m),9e-09,"forged Alloy 718, 720C/8h + 620C/8h"
+volume fraction,0.225,gamma prime + gamma double prime
+log10 number density (m^-3),23.0,listed in code; see infer2.py

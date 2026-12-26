@@ -1,0 +1,7 @@
+model,logZ_run1,err_run1,logZ_run2,err_run2,mean_gain_vs_null,BF_vs_null,surrogate_RMSE_HV
+M0 batch-B offset,-53.90,0.14,-53.73,0.14,2.78,16,7.2
+M2 nucleation sites,-54.08,0.14,-53.77,0.14,2.67,14,4.3
+M1 solute,-54.42,0.14,-53.94,0.15,2.41,11,6.6
+M0+M2 combined,-53.36,0.14,-53.32,0.14,3.25,26,
+Mnull common kinetics,-56.84,0.13,-56.34,0.13,0,1,2.6
+M4 segregation (exploratory),-55.54,0.14,-55.67,0.14,0.99,2.7,16.7
